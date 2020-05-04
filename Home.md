@@ -44,7 +44,7 @@ Press Setup WIFI and enter your wifi SSID and password
 The flasher tool will launch your default browser with the ModbusAdapter home page.
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/ConfigPage.PNG>    
+    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/Pictures/home.png>    
 </p>
 
 Click on 'configure page' and sign in using Username: admin and Password: ModbusAdapter
