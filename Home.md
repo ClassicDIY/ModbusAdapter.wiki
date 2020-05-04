@@ -55,12 +55,10 @@ Click on 'configure page' and sign in using Username: admin and Password: Modbus
 
 Set the AP password (can re-use ModbusAdapter)
 
-Enter your classic's IP, port and Name (this is the name you will use in the Android App)
-
-Enter your MQTT broker, port, user, password and root topic (this information is available from your dioty.co account)
+Enter your classic's TCP port, Modbus address and Baud Rate (usually 502, 10, 19200)
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/SetupPage.PNG>    
+    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/Pictures/Setup.png>    
 </p>
 
 Hit Apply and reset your device. 
