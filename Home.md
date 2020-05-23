@@ -63,7 +63,7 @@ Enter your classic's TCP port, Modbus address and Baud Rate (usually 502, 10, 19
 
 Hit Apply and reset your device. 
 
-# Prograqmming the ESP32 ModbusAdapter
+# Programming the ESP32 ModbusAdapter
 <p>
 Once you download extract the ZIP file for this project
 the code for the ESP32 implementation is available in the ModbusAdapter-master\Code\ESP32 folder.
