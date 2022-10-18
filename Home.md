@@ -16,13 +16,13 @@ go to the extracted folder in your download folder and run flasher.exe.
 Press the !Flash button to start the flashing process.  
  
 <p align="center">
-    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/pictures/Flasher1.PNG>    
+    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/Pictures/Flasher1.PNG>    
 </p>
 
 You may have to press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/pictures/FlashLog.PNG>    
+    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/Pictures/FlashLog.PNG>    
 </p>
 
 Press Setup WIFI and enter your wifi SSID and password
