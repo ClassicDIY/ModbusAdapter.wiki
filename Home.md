@@ -1,7 +1,7 @@
 
 The [ESP32](https://www.amazon.ca/Development-Wireless-Module-Bluetooth-Arduino/dp/B07HG5XHLB/ref=sr_1_7?crid=2TVCRO81CV0D4&keywords=esp32+development+board&qid=1580566571&sprefix=esp32%2Caps%2C367&sr=8-7) ModbusAdapter will access data from your classic over the serial Modbus RTU interface and make it available to a Modbus TCP master over WIFI. 
 
-# Flashing the ESP32 ModbusAdapter
+# Flashing the ESP32 ModbusAdapter from a Windows 10 PC
 
 <p align="center">
 <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/ESP32-pinout-mapping.png width=500>
@@ -9,37 +9,23 @@ The [ESP32](https://www.amazon.ca/Development-Wireless-Module-Bluetooth-Arduino/
 
 Connect your ESP32 device to a USB port on your PC.
 
-Download firmware.bin and flasher.exe from https://github.com/ClassicDIY/ModbusAdapter/releases
+Download firmware.zip from https://github.com/ClassicDIY/ModbusAdapter/releases and extract the content.
 
-run flasher.exe
+go to the extracted folder in your download folder and run flasher.exe.
 
-Press the !Flash button to start the flashing process.   
+Press the !Flash button to start the flashing process.  
+ 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/Flasher.PNG>    
+    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/pictures/Flasher1.PNG>    
 </p>
 
-Press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
-<p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/BeginFlash.PNG>    
-</p>
-<p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/FlashProgress.PNG>    
-</p>
-<p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/FlashLog.PNG>    
-</p>
-
-Reset your ESP32 device once Flashing is successful.
+You may have to press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/FlashDone.PNG>    
+    <img src=https://github.com/ClassicDIY/ModbusAdapter/blob/master/pictures/FlashLog.PNG>    
 </p>
 
 Press Setup WIFI and enter your wifi SSID and password
-
-<p align="center">
-    <img src=https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/WifiConfig.PNG>    
-</p>
 
 The flasher tool will launch your default browser with the ModbusAdapter home page.
 
